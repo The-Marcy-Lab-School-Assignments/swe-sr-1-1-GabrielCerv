@@ -35,7 +35,25 @@ Below, we've provided an outline for your response but feel free to modify it as
 Check out this example:
 
 ```js
-// Add your example here
+// Add your example here 
+
+
+According to MDN: a function is a block of code designed to perform a particular task. It’s a reusable set of instructions that can be called or invoked whenever you need it in your program.
+```
+You can think of a function like a recipe in a cookbook. The recipe lists the ingredients it needs(parameters) and the steps to follow (code block). Whenever you want to make that dish, you do not have to figure it out from scratch you would just follow the same recipe again. In the end, the return value is like your finished meal.
+```
+Code example: 
+```
+```js
+const addNumbers = (a, b) => {
+  return a + b;
+};
+
+addNumbers(3, 5);
+```
+In this code example, we created an arrow function called addNumbers. The (a, b) are the parameters, like ingredients you will use inside the recipe. The {} holds the code block, which contains the steps for what the function does. The return a + b; line is the return statement, sending the finished “meal” (in this case, the sum) back when the function runs.
+
+When we write addNumbers(3, 5);, we call or invoke the function. That is like deciding to follow the recipe you gather your ingredients, run through the steps, and get your final result.
 ```
 
 [Replace with your explanation of the example and explanation of the syntax]
